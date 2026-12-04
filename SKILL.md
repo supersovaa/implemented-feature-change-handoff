@@ -7,6 +7,14 @@ description: Use when revising feature requirements or design, or when planning 
 
 When the feature is already implemented and the revision leaves implementation or test planning outstanding, use the entry point below for the current phase. Its existing owner retains responsibility for the requirements, design, or plan.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 要件 | 実装済み機能の要件を変更する |
+| 設計 | 実装済み機能の設計を変更する |
+| 計画 | 既存実装に必要になった変更を計画に引き継ぐ |
+
 ## When revising requirements or design
 
 Use `grill-into-pr` for the requirements/design decisions and documentation-only PR when that workflow applies.
